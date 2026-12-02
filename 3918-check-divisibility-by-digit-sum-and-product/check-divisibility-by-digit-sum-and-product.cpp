@@ -10,7 +10,7 @@ public:
             product *= digit;
             num /= 10;
         }
-        int finalSum = sum + product;
-        return n % finalSum == 0;
+        int totalSum = sum + product;
+        return n % totalSum == 0;
     }
 };
