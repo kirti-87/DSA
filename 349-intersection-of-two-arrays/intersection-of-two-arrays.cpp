@@ -8,7 +8,6 @@ public:
                 if(find(ans.begin(), ans.end(), nums1[i])== ans.end()){
                 ans.push_back(nums1[i]);
             }
-           // break;
             }
         }
        }
